@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vea</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+      <div class="photobooth-container">
+        <h1>📸 Web Photobooth</h1>
+        
+        <!-- Live Camera Stream -->
+        <div class="booth-view">
+            <video id="video" autoplay playsinline></video>
+            <div id="countdown" class="countdown" aria-live="polite"></div>
+            <!-- Hidden canvas used to process and capture frames -->
+            <canvas id="canvas" style="display: none;"></canvas>
+        </div>
+
+        <!-- Controls -->
+        <div class="controls timer-controls">
+            <button class="timer-btn" data-seconds="0">No Timer</button>
+            <button class="timer-btn" data-seconds="3">3s Timer</button>
+            <button class="timer-btn" data-seconds="10">10s Timer</button>
+        </div>
+
+        <div class="controls strip-controls">
+            <button id="strip-3-btn" disabled>3 Strip</button>
+            <button id="strip-4-btn" disabled>4 Strip</button>
+        </div>
+
+        <div class="controls action-controls">
+            <button id="snap-btn" disabled>Take</button>
+            <button id="save-btn" disabled>Save</button>
+            <button id="clear-btn" disabled>Clear</button>
+        </div>
+
+        
+        <!-- Gallery / Photo Strip Container -->
+        <h2>Your Photo Strip</h2>
+        <div id="gallery" class="photo-strip"></div>
+    </div>
+
+    <div class="image-train train-top" aria-hidden="true">
+        <img src="Images/Website.png" alt="">
+        <img src="Images/Website2.png" alt="">
+        <img src="Images/Website.png" alt="">
+        <img src="Images/Website2.png" alt="">
+        <img src="Images/Website.png" alt="">
+        <img src="Images/Website2.png" alt="">
+    </div>
+
+    <div class="image-train train-middle" aria-hidden="true">
+        <img src="Images/Website2.png" alt="">
+        <img src="Images/Website.png" alt="">
+        <img src="Images/Website2.png" alt="">
+        <img src="Images/Website.png" alt="">
+        <img src="Images/Website2.png" alt="">
+        <img src="Images/Website.png" alt="">
+    </div>
+
+    <div class="image-train train-bottom" aria-hidden="true">
+        <img src="Images/Website.png" alt="">
+        <img src="Images/Website2.png" alt="">
+        <img src="Images/Website.png" alt="">
+        <img src="Images/Website2.png" alt="">
+        <img src="Images/Website.png" alt="">
+        <img src="Images/Website2.png" alt="">
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
